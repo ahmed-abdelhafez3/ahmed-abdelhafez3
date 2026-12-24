@@ -17,6 +17,7 @@ I finished the Digital Egypt Pioneers Initiative (DEPI) data analysis track with
 | [Space tourism bookings](https://github.com/ahmed-abdelhafez3/space_tourism_bookings) | Can a messy 10,180-row booking table be made analysis-ready? | SQL Server, pandas | 4,517 missing values resolved; price-rating correlation fixed from 0.12 to 0.84 |
 | [AgriTech analysis](https://github.com/ahmed-abdelhafez3/AgriTech-Data-Analysis) | How do climate and farm inputs move with agriculture in Egypt? | SQL Server, Power BI | 25 years of FAOSTAT, World Bank, rainfall and temperature data in a 9-table model and a dashboard |
 | [Exam management system](https://github.com/ahmed-abdelhafez3/Exam_Management_System) | Can an exam platform run on a plain SQL database? | Python, SQLite | Team of 4, my part is the database layer: admin exam builder, timed student attempts, per-question results |
+| [Portfolio site](https://github.com/ahmed-abdelhafez3/portfolio) | Where do all of these projects live in one place? | HTML, CSS, JavaScript | [Live site](https://portfolio-ahmed-nasser-abdelhafez.vercel.app): project write-ups, skills and CV in one static site |
 
 ## Skills
 
