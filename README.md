@@ -1,12 +1,12 @@
-# Ahmed Nasser Abdelhafez
-
-**Data Analyst** — Python · SQL · Power BI · Excel
+<img src="banner.png" alt="Ahmed Nasser Abdelhafez — Data Analyst · Python · SQL · Power BI · Excel" width="100%">
 
 Computer Science & AI student at Benha University (2025–2029). I take a dataset from raw and messy to a clear answer: cleaning, exploratory analysis, SQL modelling and dashboards.
 
 I finished the Digital Egypt Pioneers Initiative (DEPI) data analysis track with CLS, and I'm open to data analyst internships and freelance work.
 
 [Portfolio](https://portfolio-ahmed-nasser-abdelhafez.vercel.app) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-D97706?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
 ## Projects
 
