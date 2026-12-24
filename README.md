@@ -20,10 +20,10 @@ I finished the Digital Egypt Pioneers Initiative (DEPI) data analysis track with
 
 ## Skills
 
-**Python** pandas · NumPy · Matplotlib · Seaborn · Jupyter
-**SQL** SQL Server · SQLite · star schema · joins, aggregations, CTEs
-**BI and reporting** Power BI (DAX) · Excel (PivotTables, XLOOKUP, dashboards)
-**Analysis** data cleaning · EDA · feature engineering · missing values and outliers · RFM segmentation
+- **Python:** pandas · NumPy · Matplotlib · Seaborn · Jupyter
+- **SQL:** SQL Server · SQLite · star schema · joins, aggregations, CTEs
+- **BI and reporting:** Power BI (DAX) · Excel (PivotTables, XLOOKUP, dashboards)
+- **Analysis:** data cleaning · EDA · feature engineering · missing values and outliers · RFM segmentation
 
 ## Currently
 
