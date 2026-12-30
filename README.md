@@ -13,7 +13,7 @@ I completed the Digital Egypt Pioneers Initiative data analysis track with CLS. 
 | Case study | What I investigated | Tools |
 | --- | --- | --- |
 | [Orbit · Space tourism](https://github.com/ahmed-abdelhafez3/space_tourism_bookings) | I cleaned 10,180 source rows and traced 52.03% of confirmed ticket value to Lunar Flyby. | SQL Server · Python · Power BI |
-| [Blinkit · Delivery reliability](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/blinkit) | Across 50,000 orders, average ratings fell from 4.50 for on-time delivery to 1.99 for significant delays. | Power BI · DAX |
+| [Blinkit · Delivery reliability](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/blinkit) | Across 50,000 orders, average ratings fell from 4.50 for on-time delivery to 1.99 for significant delays. | Power BI · DAX · [SQL](projects/blinkit/sql/README.md) |
 | [Bike Buyers · Customer segments](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/bike-buyers) | The 2–5 mile group had the highest purchase rate, while the shortest commutes accounted for the most buyers. | Excel · PivotTables |
 
 ## More projects
