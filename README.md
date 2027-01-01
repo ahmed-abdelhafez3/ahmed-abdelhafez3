@@ -4,7 +4,7 @@ I'm Ahmed Nasser Abdelhafez, a Computer Science & AI student at Benha University
 
 I completed the Digital Egypt Pioneers Initiative data analysis track with CLS. I'm open to data analyst internships and freelance projects.
 
-[Portfolio](https://portfolio-ahmed-nasser-abdelhafez.vercel.app) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
+[Portfolio](https://ahmed-abdelhafez3.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-D97706?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
@@ -24,7 +24,7 @@ I completed the Digital Egypt Pioneers Initiative data analysis track with CLS. 
 | [UK train rides (Railway Intelligence)](https://github.com/ahmed-abdelhafez3/UK_Train_Rides_Project) | How busy is the network, and what does May 2024 demand look like? | SQL Server, Power BI, Python | 31,653 journeys in a star schema, 8-page dashboard, May 2024 demand forecast |
 | [AgriTech analysis](https://github.com/ahmed-abdelhafez3/AgriTech-Data-Analysis) | How do climate and farm inputs move with agriculture in Egypt? | SQL Server, Power BI | 25 years of FAOSTAT, World Bank, rainfall and temperature data in a 9-table model and a dashboard |
 | [Exam management system](https://github.com/ahmed-abdelhafez3/Exam_Management_System) | Can an exam platform run on a plain SQL database? | Python, SQLite | Team of 4, my part is the database layer: admin exam builder, timed student attempts, per-question results |
-| [Portfolio site](https://github.com/ahmed-abdelhafez3/portfolio) | Where do all of these projects live in one place? | HTML, CSS, JavaScript | [Live site](https://portfolio-ahmed-nasser-abdelhafez.vercel.app): project write-ups, skills and CV in one static site |
+| [Portfolio site](https://github.com/ahmed-abdelhafez3/portfolio) | Where do all of these projects live in one place? | HTML, CSS, JavaScript | [Live site](https://ahmed-abdelhafez3.github.io/portfolio/): project write-ups, skills and CV in one static site |
 
 ## Skills
 
