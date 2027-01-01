@@ -4,7 +4,7 @@ I'm Ahmed Nasser Abdelhafez, a Computer Science & AI student at Benha University
 
 I completed the Digital Egypt Pioneers Initiative data analysis track with CLS. I'm open to data analyst internships and freelance projects.
 
-[Portfolio](https://ahmed-abdelhafez3.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
+[Data analysis portfolio](https://ahmed-abdelhafez3.github.io/portfolio/) · [أحمد ناصر عبد الحافظ | مشاريع تحليل البيانات](https://ahmed-abdelhafez3.github.io/portfolio/ar/) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-D97706?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
