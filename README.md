@@ -1,20 +1,20 @@
-<img src="banner.png" alt="Ahmed Nasser Abdelhafez — Data Analyst · Python · SQL · Power BI · Excel" width="100%">
+# Ahmed Nasser Abdelhafez
 
-I'm Ahmed Nasser Abdelhafez, a Computer Science & AI student at Benha University (2025–2029). I use SQL and Python to check the data behind business questions, then build dashboards in Power BI and Excel.
+I'm a Computer Science & AI student at Benha University (2025–2029) and a freelance data analyst. I use SQL and Python where they are part of the project, and build dashboards in Power BI and Excel.
 
 I completed the Digital Egypt Pioneers Initiative data analysis track with CLS. I'm open to data analyst internships and freelance projects.
 
-[Data analysis portfolio](https://ahmed-abdelhafez3.github.io/portfolio/) · [أحمد ناصر عبد الحافظ | مشاريع تحليل البيانات](https://ahmed-abdelhafez3.github.io/portfolio/ar/) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
+[Data analysis portfolio](https://ahmed-abdelhafez3.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/ahmed-abdelhafez3)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-D97706?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-## Featured dashboards
+## Featured projects
 
 | Case study | What I investigated | Tools |
 | --- | --- | --- |
 | [Orbit · Space tourism](https://github.com/ahmed-abdelhafez3/space_tourism_bookings) | I cleaned 10,180 source rows and traced 52.03% of confirmed ticket value to Lunar Flyby. | SQL Server · Python · Power BI |
-| [Blinkit · Delivery reliability](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/blinkit) | Across 50,000 orders, average ratings fell from 4.50 for on-time delivery to 1.99 for significant delays. | Power BI · DAX · [SQL](projects/blinkit/sql/README.md) |
-| [Bike Buyers · Customer segments](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/bike-buyers) | The 2–5 mile group had the highest purchase rate, while the shortest commutes accounted for the most buyers. | Excel · PivotTables · [SQL](projects/bike-buyers/sql/README.md) |
+| [Blinkit · Delivery reliability](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/blinkit) | Across 50,000 orders, average ratings fell from 4.50 for on-time delivery to 1.99 for significant delays. | Power BI · DAX · SQL |
+| [Bike Buyers · Customer segments](https://github.com/ahmed-abdelhafez3/ahmed-abdelhafez3/tree/main/projects/bike-buyers) | Compared bicycle purchase decisions by commute distance, age and customer demographics. | Microsoft Excel · PivotTables · PivotCharts |
 
 ## More projects
 
