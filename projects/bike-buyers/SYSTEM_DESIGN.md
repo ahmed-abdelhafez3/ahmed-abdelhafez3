@@ -2,28 +2,41 @@
 
 [Case study](README.md)
 
-A marketing analyst needs to compare audience size with purchase likelihood. The dashboard supports exploration of the customer sample. It does not score individual leads or estimate campaign lift.
+## Objective
+
+Help a marketing analyst compare customer group sizes with bicycle purchase rates. The workbook is an exploratory dashboard; it does not score individual leads or estimate campaign lift.
+
+## Excel workflow
+
+1. Inspect the source customer worksheet.
+2. Prepare the working customer data and remove exact duplicate rows.
+3. Build PivotTables for purchase status, commute distance, age and customer demographics.
+4. Build PivotCharts and KPI cards from the PivotTables.
+5. Add slicers so viewers can filter the dashboard by the available customer attributes.
+6. Compare the number of customers and buyers alongside each purchase rate.
 
 ```mermaid
 flowchart TD
- A[Source worksheet] --> B[Working data by customer ID]
+ A[Source customer worksheet] --> B[Clean and prepare data in Excel]
  B --> C[PivotTables]
- C --> D[Dashboard charts and slicers]
- B --> E[Independent commute counts]
- D --> F[Compare segments]
- E --> F
+ C --> D[PivotCharts and KPI cards]
+ D --> E[Interactive slicers]
+ E --> F[Compare customer segments]
 ```
 
-## Measurement and validation
+## Measures and validation
 
-Keep one record per customer ID. Within each commute group, divide the count of Yes responses by the count of valid Yes and No responses. Recalculate the total from counts to avoid giving small groups equal weight.
+- **Customers:** distinct customers in the selected segment.
+- **Buyers:** customers with a Yes purchase decision.
+- **Non-buyers:** customers with a No purchase decision.
+- **Purchase rate:** buyers divided by customers in the selected segment.
 
-| Test | Expected result |
-| --- | --- |
-| Customer identifiers | 1,000 distinct IDs in 1,000 working rows |
-| Purchase field | 481 Yes and 519 No |
-| Segment totals | 366 + 169 + 162 + 192 + 111 = 1,000 |
-| 2–5 mile group | 95 buyers out of 162 customers |
-| Clear all filters | Restore the full customer population |
+| Check | Expected result |
+| --- | ---: |
+| Unique customers | 1,000 |
+| Buyers | 481 |
+| Non-buyers | 519 |
+| Overall purchase rate | 48.1% |
+| 2–5 mile commute group | 95 buyers out of 162 customers |
 
-When adding customers, check the PivotTable source range, refresh the pivots and confirm that each slicer still controls its intended charts. The original workbook uses an irregular marital-status header. Verify the field mapping before automating imports.
+The source dataset records purchase decisions and customer attributes. It does not contain transaction prices or sales revenue. Refresh the PivotTables after changing the source data, then verify that slicers still control the intended charts.
